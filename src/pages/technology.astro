@@ -1,0 +1,209 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ContactForm from '../components/ContactForm.jsx';
+
+const features = [
+  {
+    title: "Modularity",
+    description: "SOLARA's scalable layout enables deployment across varying building sizes and budgets. The system is composed of modular components which can be adjusted to accommodate glass window spans starting at 4ft, interlinking on-site to cover high-rise curtain walls.",
+    iconPath: "M 5 5 L 15 5 L 15 15 L 5 15 Z M 25 5 L 35 5 L 35 15 L 25 15 Z M 5 25 L 15 25 L 15 35 L 5 35 Z M 25 25 L 35 25 L 35 35 L 25 35 Z"
+  },
+  {
+    title: "Façade-Specific Design",
+    description: "Designed for seamless integration into standard architectural systems rather than requiring custom infrastructure. The compact tracking mechanism fits within standard glazing framing profiles without adding structural bulk.",
+    iconPath: "M 5 20 L 5 45 C 5 48, 12 48, 12 45 L 12 20 M 12 25 L 35 25 M 35 20 L 35 45 L 5 45"
+  },
+  {
+    title: "Active Optimization",
+    description: "Using time-based solar positioning and sensor-informed adjustments, the active tracking algorithm keeps panels perpendicular to sunlight. This achieves a 25% cell efficiency, far exceeding the 18% static BIPV baseline.",
+    iconPath: "M 10 10 L 30 10 L 30 30 L 10 30 Z M 10 20 L 30 20 M 20 10 L 20 30"
+  },
+  {
+    title: "Command Center SaaS",
+    description: "Paired with fully integrated desktop and mobile software, giving facility managers instant visibility into ROI, power output, orientation, and system health, with manual overrides ('Open', 'Closed', 'Track') for occupant comfort.",
+    iconPath: "M 20 10 A 10 10 0 0 1 30 20 C 30 30, 20 35, 20 40 M 20 10 A 10 10 0 0 0 10 20 C 10 30, 20 35, 20 40"
+  },
+  {
+    title: "3D Printed Composites",
+    description: "Utilizes advanced 3D printed materials for backing structures, including Carbon Fiber Composites and structural metals. This rapid prototyping DFM approach dramatically reduces weight and manufacturing costs.",
+    iconPath: "M 20 5 A 15 15 0 0 1 35 20 L 35 25 L 5 25 L 5 20 A 15 15 0 0 1 20 5 Z"
+  },
+  {
+    title: "Wind-Load Durability",
+    description: "Refining mechanical designs specifically for wind-load durability in dense urban high-altitude zones. Prototypes have validated mechanical tracking reliability exceeding 10,000 operation cycles.",
+    iconPath: "M 12 30 L 20 40 L 28 30 Z M 20 5 L 20 30"
+  }
+];
+---
+
+<Layout title="Systems - Kinetic Solar Facade Technology">
+
+  <!-- Header Banner -->
+  <section class="theme-dark section-padding" style="padding-top: 150px; text-align: center;">
+    <div class="container-custom" style="max-width: 900px;">
+      <span style="font-family: var(--meta-font); color: var(--accent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;" class="fade-in-section">
+        Platform Overview
+      </span>
+      <h1 style="margin-top: 0.5rem; margin-bottom: 2rem; font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1.1;" class="fade-in-section">
+        The Future of Solar Envelope Integration
+      </h1>
+      
+      <!-- Dynamic Diagram of Solara Panel Internals -->
+      <div class="fade-in-section" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 24px; padding: 3rem; margin-top: 3rem; position: relative; overflow: hidden; display: flex; justify-content: center;">
+        <svg viewBox="0 0 600 300" style="width: 100%; max-width: 600px; height: auto;">
+          <!-- Main glass frame structure -->
+          <rect x="150" y="40" width="300" height="220" rx="12" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="3" />
+          <rect x="170" y="60" width="260" height="180" rx="6" fill="rgba(96, 236, 217, 0.03)" stroke="rgba(96, 236, 217, 0.15)" stroke-width="2" />
+          
+          <!-- Kinetic Actuator center line -->
+          <line x1="300" y1="20" x2="300" y2="280" stroke="rgba(255,255,255,0.15)" stroke-width="2" stroke-dasharray="8,8" />
+          
+          <!-- Tilting Photovoltaic Panels -->
+          <g transform="translate(300, 100) rotate(-30)">
+            <line x1="-80" y1="0" x2="80" y2="0" stroke="var(--accent)" stroke-width="8" stroke-linecap="round" />
+            <circle cx="0" cy="0" r="6" fill="var(--white)" />
+          </g>
+          <g transform="translate(300, 150) rotate(-30)">
+            <line x1="-80" y1="0" x2="80" y2="0" stroke="var(--accent)" stroke-width="8" stroke-linecap="round" />
+            <circle cx="0" cy="0" r="6" fill="var(--white)" />
+          </g>
+          <g transform="translate(300, 200) rotate(-30)">
+            <line x1="-80" y1="0" x2="80" y2="0" stroke="var(--accent)" stroke-width="8" stroke-linecap="round" />
+            <circle cx="0" cy="0" r="6" fill="var(--white)" />
+          </g>
+          
+          <!-- Sunlight Rays -->
+          <g opacity="0.6">
+            <line x1="50" y1="60" x2="200" y2="120" stroke="#FFD54F" stroke-width="1.5" stroke-dasharray="4,4" />
+            <line x1="50" y1="110" x2="200" y2="170" stroke="#FFD54F" stroke-width="1.5" stroke-dasharray="4,4" />
+            <line x1="50" y1="160" x2="200" y2="220" stroke="#FFD54F" stroke-width="1.5" stroke-dasharray="4,4" />
+          </g>
+        </svg>
+        <div style="position: absolute; bottom: 15px; font-family: var(--meta-font); font-size: 0.8rem; color: rgba(255,255,255,0.4);">
+          SOLARA PANEL ASSEMBLY &amp; TRACKING ACTUATOR DESIGN
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: The Solara Cassette -->
+  <section class="theme-light section-padding">
+    <div class="container-custom" style="display: flex; flex-direction: column; gap: 4rem;">
+      <div class="fade-in-section" style="max-width: 800px; margin-bottom: 2rem;">
+        <span style="font-family: var(--meta-font); color: var(--darkAccent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;">
+          Core Product
+        </span>
+        <h2 style="font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.15; margin: 0.5rem 0 1rem 0;">
+          The Solara Cassette
+        </h2>
+        <h4 style="font-family: var(--heading-font); color: rgba(40,35,33,0.7); font-weight: var(--font-weight-medium); line-height: 1.4;">
+          Designed to autonomously track the sun and optimize clean energy harvesting across open facade spans.
+        </h4>
+      </div>
+
+      <!-- Feature Grid -->
+      <div class="grid-custom" style="row-gap: 4rem;">
+        {features.map((feat) => (
+          <div class="fade-in-section" style="display: flex; flex-direction: column; gap: 1.25rem;">
+            <!-- SVG feature icon frame -->
+            <div style={{
+              width: '60px',
+              height: '60px',
+              borderRadius: '12px',
+              background: 'var(--lightAccent)',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              border: '1px solid rgba(0,0,0,0.05)'
+            }}>
+              <svg viewBox="0 0 40 40" width="28" height="28" style="stroke: var(--darkAccent); stroke-width: 2.5; fill: none; stroke-linecap: round; stroke-linejoin: round;">
+                <path d={feat.iconPath} />
+              </svg>
+            </div>
+            <h3 style="font-size: 1.5rem; margin: 0; color: var(--darkAccent);">{feat.title}</h3>
+            <p style="font-size: 0.95rem; color: rgba(40,35,33,0.85); line-height: 1.6; margin: 0;">
+              {feat.description}
+            </p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: Systems Under Development -->
+  <section class="theme-light-gray section-padding" style="border-top: 1px solid rgba(0,0,0,0.05);">
+    <div class="container-custom" style="display: flex; flex-direction: column; gap: 4rem;">
+      <div class="fade-in-section" style="max-width: 750px;">
+        <span style="font-family: var(--meta-font); color: var(--darkAccent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;">
+          Pipeline
+        </span>
+        <h2 style="font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.15; margin: 0.5rem 0 1rem 0;">
+          Systems Under Development
+        </h2>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;" id="pipeline-grid">
+        <div class="fade-in-section" style="background: var(--white); padding: 3rem; border-radius: 24px; border: 1px solid rgba(0,0,0,0.05); display: flex; flex-direction: column; gap: 1.5rem; justify-content: space-between;">
+          <div>
+            <div style="font-family: var(--heading-font); font-size: 0.9rem; font-weight: bold; color: var(--accent); background: var(--darkAccent); padding: 0.4rem 1rem; border-radius: 50px; display: inline-block; margin-bottom: 1.5rem;">
+              SYSTEM 01
+            </div>
+            <h3 style="font-size: 1.8rem; margin: 0 0 1rem 0;">The Solara Shade</h3>
+            <p style="font-size: 0.95rem; color: rgba(0,0,0,0.7); line-height: 1.6; margin: 0;">
+              An adaptive shutter system designed for light commercial window walls and residential envelopes, delivering passive shade with micro-grid generation.
+            </p>
+          </div>
+          <a href="/contact" class="btn-tertiary" style="align-self: flex-start;">Inquire about shades</a>
+        </div>
+
+        <div class="fade-in-section" style="background: var(--white); padding: 3rem; border-radius: 24px; border: 1px solid rgba(0,0,0,0.05); display: flex; flex-direction: column; gap: 1.5rem; justify-content: space-between;">
+          <div>
+            <div style="font-family: var(--heading-font); font-size: 0.9rem; font-weight: bold; color: var(--accent); background: var(--darkAccent); padding: 0.4rem 1rem; border-radius: 50px; display: inline-block; margin-bottom: 1.5rem;">
+              SYSTEM 02
+            </div>
+            <h3 style="font-size: 1.8rem; margin: 0 0 1rem 0;">The Solara PV-K</h3>
+            <p style="font-size: 0.95rem; color: rgba(0,0,0,0.7); line-height: 1.6; margin: 0;">
+              Heavy-duty kinetic solar cassette frame optimized for high-altitude wind load profiles and double-glazed office facades.
+            </p>
+          </div>
+          <a href="/contact" class="btn-tertiary" style="align-self: flex-start;">Inquire about PV-K</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: Contact Form -->
+  <section class="theme-dark section-padding">
+    <div class="container-custom" style="max-width: 800px; text-align: center; margin-bottom: 3.5rem;">
+      <div class="fade-in-section">
+        <span style="font-family: var(--meta-font); color: var(--accent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;">
+          Contact
+        </span>
+        <h2 style="font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.15; margin: 0.5rem 0 1rem 0;">
+          Want to learn more? Feel free to get in touch!
+        </h2>
+        <p style="color: rgba(255,255,255,0.7); max-width: 600px; margin: 0 auto;">
+          Interested in learning more about the engineering details of the Solara system? Send us a message and our team will provide full CAD models and test logs.
+        </p>
+      </div>
+    </div>
+
+    <div class="container-custom">
+      <div class="fade-in-section">
+        <ContactForm client:load />
+      </div>
+    </div>
+  </section>
+
+  <style>
+
+    @media (max-width: 768px) {
+      #pipeline-grid {
+        grid-template-columns: 1fr !important;
+        gap: 2rem !important;
+      }
+    }
+  
+</style>
+
+</Layout>

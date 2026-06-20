@@ -1,0 +1,311 @@
+/* Design System Variables */
+:root {
+  --black-hsl: 0, 0%, 0%;
+  --white-hsl: 0, 0%, 100%;
+  --accent-hsl: 174.55, 84.62%, 66.86%; /* Replicated Mint/Cyan #60ECD9 */
+  --lightAccent-hsl: 0, 0%, 96.08%; /* Replicated Off-White #F5F5F5 */
+  --darkAccent-hsl: 18, 14.29%, 13.73%; /* Replicated Charcoal #282321 */
+
+  --black: hsla(var(--black-hsl), 1);
+  --white: hsla(var(--white-hsl), 1);
+  --accent: hsla(var(--accent-hsl), 1);
+  --lightAccent: hsla(var(--lightAccent-hsl), 1);
+  --darkAccent: hsla(var(--darkAccent-hsl), 1);
+
+  --heading-font: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --body-font: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --meta-font: 'Montserrat', sans-serif;
+
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --heading-letter-spacing: -0.03em;
+  --body-letter-spacing: -0.01em;
+  --heading-line-height: 1.15;
+  --body-line-height: 1.5;
+
+  --transition-smooth: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --transition-fast: all 0.15s ease-in-out;
+}
+
+/* Global Reset & Base */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--body-font);
+  font-size: 16px;
+  background-color: var(--white);
+  color: var(--darkAccent);
+}
+
+body {
+  font-family: var(--body-font);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: var(--body-letter-spacing);
+  line-height: var(--body-line-height);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--darkAccent);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4dd5c2;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--heading-font);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--heading-line-height);
+  letter-spacing: var(--heading-letter-spacing);
+}
+
+h1 {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  margin-bottom: 0.75rem;
+}
+
+h4 {
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+  font-weight: var(--font-weight-regular);
+  line-height: 1.4;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  font-size: clamp(1rem, 1.2vw, 1.15rem);
+  font-weight: var(--font-weight-regular);
+  color: inherit;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: var(--transition-fast);
+}
+
+/* Theme Sections */
+.theme-dark {
+  background-color: var(--darkAccent);
+  color: var(--white);
+}
+
+.theme-black {
+  background-color: var(--black);
+  color: var(--white);
+}
+
+.theme-light {
+  background-color: var(--white);
+  color: var(--darkAccent);
+}
+
+.theme-light-gray {
+  background-color: var(--lightAccent);
+  color: var(--darkAccent);
+}
+
+.theme-accent {
+  background-color: var(--accent);
+  color: var(--darkAccent);
+}
+
+/* Container & Spacing */
+.section-padding {
+  padding: clamp(4rem, 8vw, 8rem) clamp(1.5rem, 5vw, 6rem);
+}
+
+.container-custom {
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Buttons */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2.2rem;
+  font-family: var(--heading-font);
+  font-size: 1rem;
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+  border-radius: 50px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.theme-dark .btn-primary, .theme-black .btn-primary {
+  background-color: var(--accent);
+  color: var(--darkAccent);
+}
+.theme-dark .btn-primary:hover, .theme-black .btn-primary:hover {
+  background-color: var(--white);
+  color: var(--darkAccent);
+  transform: translateY(-2px);
+}
+
+.theme-light .btn-primary, .theme-light-gray .btn-primary {
+  background-color: var(--darkAccent);
+  color: var(--white);
+}
+.theme-light .btn-primary:hover, .theme-light-gray .btn-primary:hover {
+  background-color: var(--accent);
+  color: var(--darkAccent);
+  transform: translateY(-2px);
+}
+
+.theme-accent .btn-primary {
+  background-color: var(--darkAccent);
+  color: var(--white);
+}
+.theme-accent .btn-primary:hover {
+  background-color: var(--white);
+  color: var(--darkAccent);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2.2rem;
+  font-family: var(--heading-font);
+  font-size: 1rem;
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+  border-radius: 50px;
+  background-color: transparent;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.theme-dark .btn-secondary, .theme-black .btn-secondary {
+  border: 1px solid var(--white);
+  color: var(--white);
+}
+.theme-dark .btn-secondary:hover, .theme-black .btn-secondary:hover {
+  background-color: var(--white);
+  color: var(--darkAccent);
+  transform: translateY(-2px);
+}
+
+.theme-light .btn-secondary, .theme-light-gray .btn-secondary {
+  border: 1px solid var(--darkAccent);
+  color: var(--darkAccent);
+}
+.theme-light .btn-secondary:hover, .theme-light-gray .btn-secondary:hover {
+  background-color: var(--darkAccent);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+.btn-tertiary {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--heading-font);
+  font-weight: var(--font-weight-bold);
+  font-size: 1rem;
+  text-transform: uppercase;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 4px;
+  letter-spacing: 0.05em;
+  transition: var(--transition-fast);
+  cursor: pointer;
+}
+
+.btn-tertiary:hover {
+  border-bottom-color: currentColor;
+  opacity: 0.8;
+}
+
+/* Animations */
+.fade-in-section {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Infinite Marquee */
+.marquee-wrapper {
+  overflow: hidden;
+  white-space: nowrap;
+  display: flex;
+  width: 100%;
+}
+
+.marquee-content {
+  display: inline-flex;
+  animation: marquee 25s linear infinite;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Card Grids */
+.grid-custom {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2.5rem;
+}
+
+/* Mobile Nav Drawer Styles */
+.mobile-nav-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--darkAccent);
+  z-index: 1000;
+  transform: translateX(100%);
+  transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.mobile-nav-drawer.is-open {
+  transform: translateX(0);
+}

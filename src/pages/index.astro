@@ -1,0 +1,450 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Marquee from "../components/Marquee.jsx";
+import SolarFacadeSimulator from "../components/SolarFacadeSimulator.jsx";
+import ContactForm from "../components/ContactForm.jsx";
+
+const marqueeItems = [
+  "25% Kinetic Cell Efficiency",
+  "UNO Living Lab Testbed",
+  "3-in-1 Envelope Replacement Value",
+  "VentureWell E-Team Pioneer",
+  "Active Sun-Shading & Tracking",
+];
+---
+
+<Layout title="Home - Systematic Solar Facade Solutions">
+  <!-- Hero Section -->
+  <section
+    class="theme-dark"
+    style="position: relative; min-height: 100vh; display: flex; align-items: center; justify-content: center; overflow: hidden; padding-top: 100px;"
+  >
+    <!-- SVG Geometric Solar Grid Background -->
+    <!-- Removed SVG Grid -->
+
+    <div
+      class="container-custom"
+      style="position: relative; z-index: 10; display: flex; flex-direction: column; align-items: center; text-align: center; max-width: 900px; padding: 0 1.5rem;"
+    >
+      <h1
+        class="fade-in-section is-visible"
+        style="font-size: clamp(2.8rem, 6.5vw, 5.5rem); margin-bottom: 2rem; font-weight: var(--font-weight-medium); line-height: 1.1;"
+      >
+        Building systems to optimize solar energy &amp; shading at scale.
+      </h1>
+      <p
+        class="fade-in-section is-visible"
+        style="font-size: clamp(1.15rem, 1.8vw, 1.6rem); color: rgba(255,255,255,0.7); max-width: 750px; margin-bottom: 3rem; line-height: 1.5; font-family: var(--body-font);"
+      >
+        Solara designs and deploys next-generation kinetic building facades that
+        dynamically track the sun to optimize energy yields and indoor thermal
+        comfort.
+      </p>
+      <div
+        class="fade-in-section is-visible"
+        style="display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap;"
+      >
+        <a href="/about-us" class="btn-primary">Learn More</a>
+        <a href="/technology" class="btn-secondary">Explore Systems</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 1: Solar Energy - An Emerging Opportunity -->
+  <section class="theme-light section-padding">
+    <div class="container-custom grid-custom" style="align-items: center;">
+      <div class="fade-in-section">
+        <span
+          style="font-family: var(--meta-font); color: var(--darkAccent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;"
+        >
+          The Climate Imperative
+        </span>
+        <h2
+          style="margin-top: 0.5rem; font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.1;"
+        >
+          Building Envelopes: An Untapped Asset
+        </h2>
+      </div>
+      <div
+        class="fade-in-section"
+        style="display: flex; flex-direction: column; gap: 1.5rem;"
+      >
+        <p>
+          For commercial high-rise property managers, rising utility rates
+          totaling $241B annually represent a direct threat to Net Operating
+          Income (NOI). Yet, they face a physical limit: rooftops are too small
+          and crowded with HVAC equipment to host meaningful solar arrays.
+        </p>
+        <p>
+          In the U.S. alone, urban centers boast nearly 15 billion square feet
+          of vertical façade area. Currently, this surface acts as a "passive
+          liability" that leaks heat and increases cooling loads, when it should
+          be the building's primary power plant.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Our Mission -->
+  <section class="theme-light-gray section-padding">
+    <div
+      class="container-custom"
+      style="display: grid; grid-template-columns: 1fr 1.2fr; gap: 4rem; align-items: center;"
+      id="mission-grid"
+    >
+      <div class="fade-in-section" style="position: relative;">
+        <img
+          src="/double%20skin%20render1.png"
+          alt="SOLARA Double Skin Facade Render"
+          style="width: 100%; height: auto; border-radius: 20px; box-shadow: 0 15px 30px rgba(0,0,0,0.15);"
+        />
+      </div>
+
+      <div
+        class="fade-in-section"
+        style="display: flex; flex-direction: column; gap: 2rem;"
+      >
+        <span
+          style="font-family: var(--meta-font); color: var(--darkAccent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;"
+        >
+          Our Mission
+        </span>
+        <h2
+          style="font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.15; margin: 0;"
+        >
+          Bridging the Aesthetics-Efficiency Gap
+        </h2>
+        <p>
+          Traditional static solar panels are often rejected by architects as
+          visually disruptive. SOLARA solves this by framing our sun-tracking
+          technology as a dynamic architectural shading system. We enhance
+          occupant comfort by reducing glare and heat while maximizing clean
+          power generation.
+        </p>
+        <a href="/about-us" class="btn-tertiary" style="align-self: flex-start;"
+          >Learn more about our mission</a
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Our Tech & Simulator -->
+  <section
+    class="theme-dark section-padding"
+    style="border-bottom: 1px solid rgba(255,255,255,0.05);"
+  >
+    <div
+      class="container-custom"
+      style="display: flex; flex-direction: column; gap: 4rem;"
+    >
+      <div class="fade-in-section" style="max-width: 750px;">
+        <span
+          style="font-family: var(--meta-font); color: var(--accent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;"
+        >
+          The Solara System
+        </span>
+        <h2
+          style="font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.1; margin: 0.5rem 0 1.5rem 0;"
+        >
+          Dynamic Tracking &amp; Kinetic Performance
+        </h2>
+        <p style="color: rgba(255,255,255,0.7);">
+          We have engineered a patented kinetic mounting and solar tracking
+          actuator module. This core system actively adjusts the tilt angle of
+          glass-integrated PV facade cassettes to capture sunlight optimally
+          throughout the day.
+        </p>
+      </div>
+
+      <div class="fade-in-section">
+        <SolarFacadeSimulator client:load />
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Metrics -->
+  <section
+    class="theme-accent section-padding"
+    style="color: var(--darkAccent);"
+  >
+    <div class="container-custom grid-custom" style="text-align: center;">
+      <div class="fade-in-section">
+        <h1
+          style="font-size: clamp(3rem, 7vw, 5.5rem); font-weight: var(--font-weight-bold); margin: 0; line-height: 1;"
+        >
+          25%
+        </h1>
+        <p
+          style="font-weight: var(--font-weight-bold); font-size: 1.15rem; margin-top: 0.5rem;"
+        >
+          Kinetic PV Cell Efficiency
+        </p>
+      </div>
+      <div class="fade-in-section">
+        <h1
+          style="font-size: clamp(3rem, 7vw, 5.5rem); font-weight: var(--font-weight-bold); margin: 0; line-height: 1;"
+        >
+          ~25%
+        </h1>
+        <p
+          style="font-weight: var(--font-weight-bold); font-size: 1.15rem; margin-top: 0.5rem;"
+        >
+          Improved Energy Gain
+        </p>
+      </div>
+      <div class="fade-in-section">
+        <h1
+          style="font-size: clamp(3rem, 7vw, 5.5rem); font-weight: var(--font-weight-bold); margin: 0; line-height: 1;"
+        >
+          7-10
+        </h1>
+        <p
+          style="font-weight: var(--font-weight-bold); font-size: 1.15rem; margin-top: 0.5rem;"
+        >
+          Years Payback Period ROI
+        </p>
+      </div>
+      <div class="fade-in-section">
+        <h1
+          style="font-size: clamp(3rem, 7vw, 5.5rem); font-weight: var(--font-weight-bold); margin: 0; line-height: 1;"
+        >
+          $241B
+        </h1>
+        <p
+          style="font-weight: var(--font-weight-bold); font-size: 1.15rem; margin-top: 0.5rem;"
+        >
+          US Annual Building Energy Bill
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Pilot & Marquee Banner -->
+  <!-- <section class="theme-dark" style="padding: 0;">
+    <Marquee items={marqueeItems} speed={22} client:load />
+    
+    <div class="section-padding container-custom" style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 4rem; align-items: center;" id="pilot-grid">
+      <div class="fade-in-section" style="display: flex; flex-direction: column; gap: 1.5rem;">
+        <span style="font-family: var(--meta-font); color: var(--accent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;">
+          Case Study
+        </span>
+        <h2 style="font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.15; margin: 0;">
+          The UNO Living Lab Testbed
+        </h2>
+        <p style="color: rgba(255,255,255,0.7);">
+          Developed at the University of New Orleans, our tracking facade testbed validates micro-actuator positioning and active solar tracking controls, yielding ~15–25% improved energy gains under real-world conditions.
+        </p>
+        <a href="/uno-project-page" class="btn-primary" style="align-self: flex-start; margin-top: 1rem;">View Pilot Details</a>
+      </div>
+      
+      <div class="fade-in-section" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); padding: 2rem; border-radius: 20px;">
+        <ul style="list-style: none; display: flex; flex-direction: column; gap: 1.25rem;">
+          <li style="display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 0.75rem;">
+            <span style="color: rgba(255,255,255,0.5);">Research Partner</span>
+            <span style="font-weight: bold; color: var(--accent);">Univ. of New Orleans</span>
+          </li>
+          <li style="display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 0.75rem;">
+            <span style="color: rgba(255,255,255,0.5);">Reliability Testing</span>
+            <span style="font-weight: bold; color: var(--accent);">&gt;10,000 Cycles</span>
+          </li>
+          <li style="display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 0.75rem;">
+            <span style="color: rgba(255,255,255,0.5);">Target Variance</span>
+            <span style="font-weight: bold; color: var(--accent);">&lt;15% Sim vs. Actual</span>
+          </li>
+          <li style="display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 0.75rem;">
+            <span style="color: rgba(255,255,255,0.5);">Support Ecosystem</span>
+            <span style="font-weight: bold; color: var(--accent);">FUEL LA &amp; TheBeach@UNO</span>
+          </li>
+          <li style="display: flex; justify-content: space-between; padding-bottom: 0.25rem;">
+            <span style="color: rgba(255,255,255,0.5);">Development Stage</span>
+            <span style="font-weight: bold; color: var(--accent);">V2 Prototype (Mo 7)</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- Section 6: A New Solar Paradigm -->
+  <section
+    class="theme-light section-padding"
+    style="border-top: 1px solid var(--lightAccent);"
+  >
+    <div
+      class="container-custom"
+      style="display: flex; flex-direction: column; gap: 4rem;"
+    >
+      <div class="fade-in-section" style="max-width: 750px;">
+        <span
+          style="font-family: var(--meta-font); color: var(--darkAccent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;"
+        >
+          The Next Generation of Architecture
+        </span>
+        <h2
+          style="font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.1; margin: 0.5rem 0 1.5rem 0;"
+        >
+          A New Building Paradigm
+        </h2>
+      </div>
+
+      <div class="grid-custom">
+        <div
+          class="fade-in-section"
+          style="background: var(--lightAccent); padding: 2.5rem; border-radius: 20px; display: flex; flex-direction: column; gap: 1rem;"
+        >
+          <h3 style="font-size: 1.35rem; color: var(--darkAccent);">
+            80% Heat Deflection
+          </h3>
+          <p style="font-size: 0.95rem; line-height: 1.6;">
+            By tracking the sun, Solara facade systems deflect over 80% of heat
+            gains in peak summer, reducing interior building solar load and
+            mechanical cooling costs dramatically.
+          </p>
+        </div>
+        <div
+          class="fade-in-section"
+          style="background: var(--lightAccent); padding: 2.5rem; border-radius: 20px; display: flex; flex-direction: column; gap: 1rem;"
+        >
+          <h3 style="font-size: 1.35rem; color: var(--darkAccent);">
+            High Yield PV Core
+          </h3>
+          <p style="font-size: 0.95rem; line-height: 1.6;">
+            Static panels lose efficiency under diagonal light. Our
+            micro-actuators keep the solar cells positioned at an optimal
+            perpendicular angle to incoming rays to generate clean power.
+          </p>
+        </div>
+        <div
+          class="fade-in-section"
+          style="background: var(--lightAccent); padding: 2.5rem; border-radius: 20px; display: flex; flex-direction: column; gap: 1rem;"
+        >
+          <h3 style="font-size: 1.35rem; color: var(--darkAccent);">
+            Aesthetic Innovation
+          </h3>
+          <p style="font-size: 0.95rem; line-height: 1.6;">
+            We collaborate with architectural teams to create kinetic facade
+            elevations that bring building skins to life, merging engineering
+            utility with futuristic aesthetics.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 7: Services -->
+  <section class="theme-light-gray section-padding">
+    <div
+      class="container-custom"
+      style="display: flex; flex-direction: column; gap: 4rem;"
+    >
+      <div class="fade-in-section" style="max-width: 750px;">
+        <span
+          style="font-family: var(--meta-font); color: var(--darkAccent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;"
+        >
+          Offerings
+        </span>
+        <h2
+          style="font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.1; margin: 0.5rem 0 1.5rem 0;"
+        >
+          Services &amp; Systems
+        </h2>
+      </div>
+
+      <div class="grid-custom">
+        <div
+          class="fade-in-section"
+          style="background: var(--white); padding: 3rem 2.5rem; border-radius: 24px; border: 1px solid rgba(0,0,0,0.05); display: flex; flex-direction: column; gap: 1.5rem; justify-content: space-between; box-shadow: 0 10px 20px rgba(0,0,0,0.02);"
+        >
+          <div>
+            <h3 style="font-size: 1.75rem; margin-bottom: 0.5rem;">
+              Solar Potential Feasibility
+            </h3>
+            <p
+              style="font-size: 1rem; color: rgba(0,0,0,0.7); line-height: 1.6;"
+            >
+              Our state of the art laboratory and simulation engines analyze
+              building shadow patterns, wind load profiles, and solar
+              orientations to design custom kinetic configurations starting from
+              $999 per building.
+            </p>
+          </div>
+          <a
+            href="/service"
+            class="btn-tertiary"
+            style="align-self: flex-start;">Learn more about Feasibility</a
+          >
+        </div>
+
+        <div
+          class="fade-in-section"
+          style="background: var(--white); padding: 3rem 2.5rem; border-radius: 24px; border: 1px solid rgba(0,0,0,0.05); display: flex; flex-direction: column; gap: 1.5rem; justify-content: space-between; box-shadow: 0 10px 20px rgba(0,0,0,0.02);"
+        >
+          <div>
+            <h3 style="font-size: 1.75rem; margin-bottom: 0.5rem;">
+              Kinetic Facade Systems
+            </h3>
+            <p
+              style="font-size: 1rem; color: rgba(0,0,0,0.7); line-height: 1.6;"
+            >
+              We manufacture and deliver complete modular facade systems,
+              including glass-integrated solar panels, kinetic mounting
+              actuators, and centralized building management systems (BMS)
+              controls.
+            </p>
+          </div>
+          <a
+            href="/technology"
+            class="btn-tertiary"
+            style="align-self: flex-start;">Explore systems</a
+          >
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 8: Contact -->
+  <section class="theme-dark section-padding">
+    <div
+      class="container-custom"
+      style="max-width: 800px; text-align: center; margin-bottom: 3.5rem;"
+    >
+      <div class="fade-in-section">
+        <span
+          style="font-family: var(--meta-font); color: var(--accent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;"
+        >
+          Contact
+        </span>
+        <h2
+          style="font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.15; margin: 0.5rem 0 1rem 0;"
+        >
+          Let's Architect the Future
+        </h2>
+        <p
+          style="color: rgba(255,255,255,0.7); max-width: 600px; margin: 0 auto;"
+        >
+          Interested in integrating SOLARA kinetic facade panels onto your
+          project? Fill out some details, and our solar architectural engineers
+          will compile a project assessment for you.
+        </p>
+      </div>
+    </div>
+
+    <div class="container-custom">
+      <div class="fade-in-section">
+        <ContactForm client:load />
+      </div>
+    </div>
+  </section>
+
+  <style>
+    @media (max-width: 900px) {
+      #mission-grid {
+        grid-template-columns: 1fr !important;
+        gap: 3rem !important;
+      }
+      #pilot-grid {
+        grid-template-columns: 1fr !important;
+        gap: 2.5rem !important;
+      }
+    }
+  </style>
+</Layout>

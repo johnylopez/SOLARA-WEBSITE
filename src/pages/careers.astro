@@ -1,0 +1,113 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const positions = [
+  { title: "Senior Mechanical Engineer (Facade Actuators)", location: "New Orleans, LA / Hybrid", team: "Engineering", type: "Full-Time" },
+  { title: "Solar PV Integration Engineer", location: "New Orleans, LA / Hybrid", team: "Engineering", type: "Full-Time" },
+  { title: "BIM & Shading Simulation Developer", location: "New Orleans, LA / Hybrid", team: "Software", type: "Full-Time" },
+  { title: "Project Manager (Solar & Facade Deployments)", location: "New Orleans, LA / On-Site", team: "Operations", type: "Full-Time" }
+];
+---
+
+<Layout title="Careers - Join the SOLARA Team">
+  
+  <!-- Header Banner -->
+  <section class="theme-dark section-padding" style="padding-top: 150px; text-align: center;">
+    <div class="container-custom" style="max-width: 900px;">
+      <span style="font-family: var(--meta-font); color: var(--accent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;" class="fade-in-section">
+        Work with Us
+      </span>
+      <h1 style="margin-top: 0.5rem; margin-bottom: 2rem; font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1.1;" class="fade-in-section">
+        Careers at SOLARA
+      </h1>
+      <p style="color: rgba(255,255,255,0.7); font-size: 1.25rem; max-width: 700px; margin: 0 auto;" class="fade-in-section">
+        Help us build the next generation of active, energy-generating building skins.
+      </p>
+    </div>
+  </section>
+
+  <!-- Ethos Section -->
+  <section class="theme-light section-padding">
+    <div class="container-custom" style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 4rem; align-items: center;" id="ethos-grid">
+      <div class="fade-in-section" style="display: flex; flex-direction: column; gap: 1.5rem;">
+        <span style="font-family: var(--meta-font); color: var(--darkAccent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;">
+          Our Ethos
+        </span>
+        <h2 style="font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.15; margin: 0;">
+          Speed Over Perfection in Action
+        </h2>
+        <p style="color: rgba(0,0,0,0.85); line-height: 1.6;">
+          Trillions of kWh continue to be wasted daily across inefficient commercial building facades, escalating a carbon crisis that demands urgent structural changes.
+        </p>
+        <p style="color: rgba(0,0,0,0.85); line-height: 1.6;">
+          At Solara, we refuse to let envelope designs sit in architectural labs for decades. We design, fabricate, test, and install dynamic tracking panels directly in the field. Real-world climate challenges require real-world deployments.
+        </p>
+      </div>
+
+      <div class="fade-in-section" style="background: var(--lightAccent); padding: 3rem; border-radius: 20px; display: flex; flex-direction: column; gap: 1.5rem;">
+        <h3 style="font-size: 1.5rem; margin: 0; color: var(--darkAccent);">Why Join SOLARA?</h3>
+        <ul style="list-style: none; display: flex; flex-direction: column; gap: 1rem;">
+          <li style="display: flex; align-items: flex-start; gap: 0.75rem; font-size: 0.95rem; line-height: 1.4;">
+            <span style="color: var(--accent); font-weight: bold; font-size: 1.2rem; line-height: 1;">✔</span>
+            <span><strong>High Impact:</strong> Directly decarbonize high-density urban grids.</span>
+          </li>
+          <li style="display: flex; align-items: flex-start; gap: 0.75rem; font-size: 0.95rem; line-height: 1.4;">
+            <span style="color: var(--accent); font-weight: bold; font-size: 1.2rem; line-height: 1;">✔</span>
+            <span><strong>Innovation First:</strong> Work at the intersection of architecture, robotics, and PV materials.</span>
+          </li>
+          <li style="display: flex; align-items: flex-start; gap: 0.75rem; font-size: 0.95rem; line-height: 1.4;">
+            <span style="color: var(--accent); font-weight: bold; font-size: 1.2rem; line-height: 1;">✔</span>
+            <span><strong>Gulf Coast Roots:</strong> Work alongside co-founders Johny, Yilin, and Victoria in a collaborative research ecosystem.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Open Positions -->
+  <section class="theme-light-gray section-padding" style="border-top: 1px solid rgba(0,0,0,0.05);">
+    <div class="container-custom" style="display: flex; flex-direction: column; gap: 4rem;">
+      <div class="fade-in-section">
+        <h2 style="font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.15; margin: 0;">
+          Open Positions
+        </h2>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+        {positions.map((pos) => (
+          <div class="fade-in-section" style="background: var(--white); padding: 2.25rem 3rem; border-radius: 24px; border: 1px solid rgba(0,0,0,0.05); display: flex; justify-content: space-between; align-items: center;" class="position-item">
+            <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+              <h3 style="font-size: 1.4rem; margin: 0; color: var(--darkAccent);">{pos.title}</h3>
+              <div style="display: flex; gap: 1.5rem; font-family: var(--meta-font); font-size: 0.85rem; color: rgba(0,0,0,0.5);">
+                <span>📍 {pos.location}</span>
+                <span>💼 {pos.team}</span>
+                <span>⏰ {pos.type}</span>
+              </div>
+            </div>
+            <a href="/contact" class="btn-secondary" style="padding: 0.75rem 1.75rem; font-size: 0.85rem;">Apply Now</a>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <style>
+
+    @media (max-width: 900px) {
+      #ethos-grid {
+        grid-template-columns: 1fr !important;
+        gap: 3rem !important;
+      }
+    }
+    @media (max-width: 600px) {
+      .position-item {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 1.5rem !important;
+        padding: 2rem !important;
+      }
+    }
+  
+</style>
+
+</Layout>

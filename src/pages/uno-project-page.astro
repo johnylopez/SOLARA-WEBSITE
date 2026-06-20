@@ -1,0 +1,92 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="UNO Case Study - Living Lab Testbed">
+
+  <!-- Header Banner -->
+  <section class="theme-dark section-padding" style="padding-top: 150px; text-align: center;">
+    <div class="container-custom" style="max-width: 900px;">
+      <span style="font-family: var(--meta-font); color: var(--accent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;" class="fade-in-section">
+        Pilot Showcase
+      </span>
+      <h1 style="margin-top: 0.5rem; margin-bottom: 2rem; font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1.1;" class="fade-in-section">
+        UNO Living Lab Testbed
+      </h1>
+      <p style="color: rgba(255,255,255,0.7); font-size: 1.25rem; max-width: 700px; margin: 0 auto;" class="fade-in-section">
+        Verifying dynamic kinetic shading, 3D printed modular structures, and active solar tracking algorithms in a real-world University environment.
+      </p>
+    </div>
+  </section>
+
+  <!-- Big Numbers -->
+  <section class="theme-accent section-padding" style="color: var(--darkAccent); border-bottom: 1px solid rgba(0,0,0,0.05);">
+    <div class="container-custom" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; text-align: center;" id="numbers-grid">
+      <div class="fade-in-section">
+        <h1 style="font-size: clamp(3rem, 7vw, 6rem); font-weight: bold; margin: 0; line-height: 1;">&lt; 15%</h1>
+        <p style="font-weight: bold; font-size: 1.1rem; margin-top: 0.5rem;">Simulation-to-Actual Variance</p>
+      </div>
+      <div class="fade-in-section">
+        <h1 style="font-size: clamp(3rem, 7vw, 6rem); font-weight: bold; margin: 0; line-height: 1;">10K+</h1>
+        <p style="font-weight: bold; font-size: 1.1rem; margin-top: 0.5rem;">Reliability Cycles Tested</p>
+      </div>
+      <div class="fade-in-section">
+        <h1 style="font-size: clamp(3rem, 7vw, 6rem); font-weight: bold; margin: 0; line-height: 1;">25%</h1>
+        <p style="font-weight: bold; font-size: 1.1rem; margin-top: 0.5rem;">Active PV Cell Efficiency</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Story Details -->
+  <section class="theme-light section-padding">
+    <div class="container-custom" style="display: grid; grid-template-columns: 1fr 1.5fr; gap: 4rem;" id="details-grid">
+      <div class="fade-in-section">
+        <span style="font-family: var(--meta-font); color: var(--darkAccent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;">
+          Case Details
+        </span>
+        <h2 style="font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.15; margin: 0.5rem 0 1.5rem 0;">
+          Project Stories
+        </h2>
+      </div>
+
+      <div class="fade-in-section" style="display: flex; flex-direction: column; gap: 2rem;">
+        <div>
+          <h3 style="font-size: 1.5rem; margin-bottom: 0.75rem; color: var(--darkAccent);">The Research Challenge</h3>
+          <p style="font-size: 0.95rem; line-height: 1.6; color: rgba(0,0,0,0.85);">
+            High-rise commercial properties face rising energy utility rates and decarbonization mandates but have very limited roof space for solar panels. Unlocking vertical facades represents a massive opportunity. However, static vertical PV suffers from low efficiency due to fixed angles, and dual-axis ground-mount trackers are too heavy and bulky. The SOLARA team aimed to miniaturize active sun tracking for building facade envelopes.
+          </p>
+        </div>
+
+        <div>
+          <h3 style="font-size: 1.5rem; margin-bottom: 0.75rem; color: var(--darkAccent);">The Living Lab Solution</h3>
+          <p style="font-size: 0.95rem; line-height: 1.6; color: rgba(0,0,0,0.85);">
+            Initiated in 2024, the SOLARA Living Lab testbed leverages the University of New Orleans (UNO) ecosystem. The team uses the UNO Advanced Materials Research Lab for composite durability testing and the campus machine shop for structural metal and 3D printed backing fabrication. By active tracking, the cassettes tilt to maximize incoming solar radiation, increasing yield to 25% (vs 18% static baseline).
+          </p>
+        </div>
+
+        <div>
+          <h3 style="font-size: 1.5rem; margin-bottom: 0.75rem; color: var(--darkAccent);">Results &amp; Next Milestones</h3>
+          <p style="font-size: 0.95rem; line-height: 1.6; color: rgba(0,0,0,0.85);">
+            The prototype system has verified the feasibility of facade-integrated mechanical actuation and control logic. Current milestones focus on refining the mechanical structure to withstand high-altitude wind loads, preparing a provisional patent, and deploying the V2 prototype at month 7. The project has been supported by FUEL Louisiana and selected for the VentureWell E-Team program.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <style>
+
+    @media (max-width: 768px) {
+      #numbers-grid {
+        grid-template-columns: 1fr !important;
+        gap: 2rem !important;
+      }
+      #details-grid {
+        grid-template-columns: 1fr !important;
+        gap: 2rem !important;
+      }
+    }
+  
+</style>
+
+</Layout>

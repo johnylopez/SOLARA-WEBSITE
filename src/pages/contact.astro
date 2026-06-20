@@ -1,0 +1,40 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ContactForm from '../components/ContactForm.jsx';
+---
+
+<Layout title="Contact Us - Feasibility Assessment & Quotes">
+  
+  <section class="theme-light section-padding" style="padding-top: 150px; min-height: 90vh; display: flex; align-items: center;">
+    <div class="container-custom" style="max-width: 800px;">
+      
+      <div class="fade-in-section" style="text-align: center; margin-bottom: 4rem;">
+        <span style="font-family: var(--meta-font); color: var(--darkAccent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;">
+          Get in Touch
+        </span>
+        <h1 style="margin-top: 0.5rem; margin-bottom: 1.5rem; font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1.1; color: var(--darkAccent);">
+          Contact Us
+        </h1>
+        <p style="color: rgba(40,35,33,0.7); max-width: 600px; margin: 0 auto; font-size: 1.1rem;">
+          Interested in working together? Fill out some info and we will be in touch shortly. We can’t wait to hear from you!
+        </p>
+      </div>
+
+      <div class="fade-in-section" style="background: var(--lightAccent); padding: 3.5rem 3rem; border-radius: 24px; border: 1px solid rgba(0,0,0,0.05); box-shadow: 0 10px 30px rgba(0,0,0,0.02);" id="form-container">
+        <ContactForm client:load />
+      </div>
+
+    </div>
+  </section>
+
+  <style>
+
+    @media (max-width: 600px) {
+      #form-container {
+        padding: 2rem 1.5rem !important;
+      }
+    }
+  
+</style>
+
+</Layout>

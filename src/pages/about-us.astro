@@ -1,0 +1,187 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ContactForm from '../components/ContactForm.jsx';
+
+const team = [
+  {
+    name: "Johny Lopez",
+    role: "Co-founder / Mechanical & Prototyping Lead",
+    bio: "Johny Lopez manages embedded controls and system integration. He engineers the kinetic mechanisms and mounting systems, specializing in CAD (Fusion360), rapid prototyping (CNC/3D printing), and project management. He holds a Master of Science in Computer Science from the University of New Orleans.",
+    initials: "JL",
+    imagePath: "/johny-portrait.jpg"
+  },
+  {
+    name: "Yilin Zheng",
+    role: "Co-founder / Design & Product/Systems Lead",
+    bio: "Yilin Zheng specializes in IoT integration, UI/UX design, and computational design practice, conducting performance tests against fixed baseline environments. She is an expert in parametric geometry modeling and digital design tools, holding a Master of Science in Computational Design Practice from Columbia University.",
+    initials: "YZ",
+    imagePath: "/yilin-portrait.png"
+  },
+  {
+    name: "Victoria López",
+    role: "Co-founder / Design & Energy/Carbon Lead",
+    bio: "Victoria López oversees architectural facade detailing, thermal performance modeling, and carbon footprint reduction audits. She is an expert in construction documentation, U-value calculation, optical glare analysis, and code compliance verification, holding a Bachelor of Architecture from Louisiana State University.",
+    initials: "VL",
+    imagePath: "/victoria-portrait.png"
+  }
+];
+
+const advisors = [
+  {
+    name: "Dr. Meftahul Ferdaus",
+    role: "Academic Mentor",
+    bio: "Assists the team with scientific validation and energy tracking modeling."
+  },
+  {
+    name: "Austin Collins",
+    role: "Solar Industry Mentor",
+    bio: "Advises on PV cell integration, electrical grid logistics, and manufacturing."
+  },
+  {
+    name: "Travis Conrad",
+    role: "Facades Specialist, Mitrex",
+    bio: "Provides technical consulting on glass-integrated BIPV envelope assemblies."
+  },
+  {
+    name: "Jace Dugas",
+    role: "CEO, Additive Innovators",
+    bio: "Advises on structural 3D printing, materials engineering, and scaling DFM structures."
+  },
+  {
+    name: "James Warton",
+    role: "Facade Design Advisor",
+    bio: "Provides constructability reviews and envelope tie-in detail specifications."
+  },
+  {
+    name: "Dr. Mahdi Abdelguerfi",
+    role: "Computational Advisor (UNO)",
+    bio: "UNO Computer Science Department Chair, advising on high-performance shadow simulations."
+  },
+  {
+    name: "Shafin Khan",
+    role: "Commercialization Mentor",
+    bio: "VP of Commercialization at TheBeach@UNO, guiding go-to-market and IP strategy."
+  }
+];
+---
+
+<Layout title="About - Our Team and Advisors">
+
+  <!-- Header Banner -->
+  <section class="theme-light section-padding" style="padding-top: 150px; text-align: center;">
+    <div class="container-custom" style="max-width: 900px;">
+      <span style="font-family: var(--meta-font); color: var(--darkAccent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;" class="fade-in-section">
+        Our Story
+      </span>
+      <h1 style="margin-top: 0.5rem; margin-bottom: 2rem; font-size: clamp(2.3rem, 4.5vw, 3.8rem); line-height: 1.15; color: var(--darkAccent);" class="fade-in-section">
+        Building the first scalable systems for dynamic building envelopes
+      </h1>
+      <p style="color: rgba(0,0,0,0.7); font-size: 1.15rem; max-width: 800px; margin: 0 auto; line-height: 1.6; text-align: justify;" class="fade-in-section">
+        SOLARA was co-founded in 2024 by Johny Lopez, Yilin Zheng, and Victoria López. Observing that commercial building facades represent a massive untapped asset for urban renewable energy and shading, the trio set out to bridge the aesthetics-efficiency gap. SOLARA develops modular, kinetic building skins that dynamically track the sun to optimize power yield and glare control, transforming building envelopes into clean power plants.
+      </p>
+    </div>
+  </section>
+
+  <!-- Meet the Team -->
+  <section class="theme-light-gray section-padding" style="border-top: 1px solid rgba(0,0,0,0.05);">
+    <div class="container-custom" style="display: flex; flex-direction: column; gap: 4rem;">
+      <div class="fade-in-section">
+        <h2 style="font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.15; margin: 0 0 1rem 0; text-align: center;">
+          Meet the Team
+        </h2>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem;" id="team-grid">
+        {team.map((member) => (
+          <div class="fade-in-section" style="background: var(--white); border-radius: 24px; border: 1px solid rgba(0,0,0,0.05); overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 10px 20px rgba(0,0,0,0.01);">
+            <!-- Large Rectangular Team Portrait -->
+            <img src={member.imagePath} alt={member.name} style={{
+              width: '100%',
+              height: 'auto',
+              display: 'block',
+              borderBottom: '1px solid rgba(0,0,0,0.05)'
+            }} />
+            
+            <!-- Text Content Underneath -->
+            <div style="padding: 2.5rem; display: flex; flex-direction: column; gap: 1rem; flex-grow: 1;">
+              <div>
+                <h3 style="font-size: 1.6rem; margin: 0; color: var(--darkAccent);">{member.name}</h3>
+                <div style="font-family: var(--meta-font); font-size: 0.85rem; font-weight: bold; color: rgba(0,0,0,0.4); text-transform: uppercase; margin-top: 0.35rem;">
+                  {member.role}
+                </div>
+              </div>
+              <p style="font-size: 0.95rem; color: rgba(0,0,0,0.7); line-height: 1.6; margin: 0; text-align: justify;">
+                {member.bio}
+              </p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Advisors -->
+  <section class="theme-light section-padding" style="border-top: 1px solid rgba(0,0,0,0.05);">
+    <div class="container-custom" style="display: flex; flex-direction: column; gap: 4rem;">
+      <div class="fade-in-section">
+        <h2 style="font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.15; margin: 0 0 1rem 0; text-align: center;">
+          Board &amp; Advisors
+        </h2>
+      </div>
+
+      <div class="grid-custom">
+        {advisors.map((adv) => (
+          <div class="fade-in-section" style="background: var(--lightAccent); padding: 2.5rem; border-radius: 20px; display: flex; flex-direction: column; gap: 1rem;">
+            <div>
+              <h3 style="font-size: 1.35rem; color: var(--darkAccent); margin: 0;">{adv.name}</h3>
+              <div style="font-family: var(--meta-font); font-size: 0.8rem; font-weight: bold; color: rgba(0,0,0,0.4); text-transform: uppercase; margin-top: 0.25rem;">
+                {adv.role}
+              </div>
+            </div>
+            <p style="font-size: 0.9rem; color: rgba(0,0,0,0.7); line-height: 1.6; margin: 0;">
+              {adv.bio}
+            </p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form Section -->
+  <section class="theme-dark section-padding">
+    <div class="container-custom" style="max-width: 800px; text-align: center; margin-bottom: 3.5rem;">
+      <div class="fade-in-section">
+        <span style="font-family: var(--meta-font); color: var(--accent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;">
+          Contact
+        </span>
+        <h2 style="font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.15; margin: 0.5rem 0 1rem 0;">
+          Let's architect a cleaner envelope
+        </h2>
+      </div>
+    </div>
+
+    <div class="container-custom">
+      <div class="fade-in-section">
+        <ContactForm client:load />
+      </div>
+    </div>
+  </section>
+
+  <style>
+
+    @media (max-width: 1024px) {
+      #team-grid {
+        grid-template-columns: 1fr 1fr !important;
+        gap: 2.5rem !important;
+      }
+    }
+    @media (max-width: 768px) {
+      #team-grid {
+        grid-template-columns: 1fr !important;
+        gap: 2rem !important;
+      }
+    }
+  
+</style>
+
+</Layout>

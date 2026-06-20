@@ -1,0 +1,78 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const products = [
+  {
+    id: "prod-feasibility",
+    title: "Solar Potential Feasibility Assessment",
+    price: "$999.00",
+    description: "A comprehensive digital simulation modeling shadow masks, dynamic glare reductions, envelope U-values, and annual PV generation curves specific to your project coordinates.",
+    tag: "Simulation Services"
+  },
+  {
+    id: "prod-revit",
+    title: "Revit & BIM Cassette Integration Files",
+    price: "$399.00",
+    description: "Downloadable dynamic architectural families, full CAD details, structural tie-in specs, and wind load load charts for standard window mullion grids.",
+    tag: "Integration Assets"
+  },
+  {
+    id: "prod-mockup",
+    title: "Physical Facade Mockup (Sample Module)",
+    price: "$1,499.00",
+    description: "A scaled physical structural cassette module containing dummy PV layers and Counterweight mechanisms, designed for design client reviews and material inspections.",
+    tag: "Physical Samples"
+  }
+];
+---
+
+<Layout title="Store - Feasibility Assessments & BIM Files">
+  
+  <!-- Header Banner -->
+  <section class="theme-dark section-padding" style="padding-top: 150px; text-align: center;">
+    <div class="container-custom" style="max-width: 900px;">
+      <span style="font-family: var(--meta-font); color: var(--accent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;" class="fade-in-section">
+        Solara Store
+      </span>
+      <h1 style="margin-top: 0.5rem; margin-bottom: 2rem; font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1.1;" class="fade-in-section">
+        Store &amp; Feasibility Shop
+      </h1>
+    </div>
+  </section>
+
+  <!-- Products Catalog -->
+  <section class="theme-light section-padding">
+    <div class="container-custom" style="display: flex; flex-direction: column; gap: 4rem;">
+      
+      <div class="fade-in-section" style="border-bottom: 1px solid rgba(0,0,0,0.05); padding-bottom: 1.5rem;">
+        <h2 style="font-size: 1.8rem; margin: 0; color: var(--darkAccent);">Available Services &amp; Assets</h2>
+      </div>
+
+      <div class="grid-custom">
+        {products.map((prod) => (
+          <div class="fade-in-section" style="background: var(--white); padding: 3rem 2.5rem; border-radius: 24px; border: 1px solid rgba(0,0,0,0.05); display: flex; flex-direction: column; justify-content: space-between; gap: 2rem; box-shadow: 0 10px 20px rgba(0,0,0,0.02);">
+            <div style="display: flex; flex-direction: column; gap: 1rem;">
+              <span style="font-family: var(--meta-font); font-weight: bold; font-size: 0.75rem; color: var(--accent); background: var(--darkAccent); padding: 0.3rem 0.85rem; border-radius: 50px; display: inline-block; align-self: flex-start; text-transform: uppercase;">
+                {prod.tag}
+              </span>
+              <h3 style="font-size: 1.6rem; color: var(--darkAccent); line-height: 1.25; margin: 0.5rem 0 0 0;">
+                {prod.title}
+              </h3>
+              <div style="font-family: var(--heading-font); font-size: 1.5rem; font-weight: bold; color: var(--darkAccent);">
+                {prod.price}
+              </div>
+              <p style="font-size: 0.95rem; color: rgba(0,0,0,0.7); line-height: 1.6; margin: 0;">
+                {prod.description}
+              </p>
+            </div>
+            <a href="/contact" class="btn-primary" style="text-align: center; font-size: 0.85rem; padding: 0.85rem 1.5rem;">
+              Inquire / Purchase
+            </a>
+          </div>
+        ))}
+      </div>
+
+    </div>
+  </section>
+
+</Layout>

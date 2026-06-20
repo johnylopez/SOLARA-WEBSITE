@@ -1,0 +1,252 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ContactForm from '../components/ContactForm.jsx';
+
+const capabilities = [
+  { title: "Dynamic Shading & Shadow Masks", desc: "Modeling micro-shading patterns cast by adjacent urban structures throughout the year to optimize kinetic panel programming." },
+  { title: "Daylight & Glare (DGP) Analysis", desc: "Simulating indoor daylight penetration levels to maximize thermal comfort and reduce workspace visual fatigue." },
+  { title: "Envelope Thermal Load (U-Value) Studies", desc: "Quantifying facade heat deflection and HVAC load savings achieved under dynamic kinetic envelope insulation." },
+  { title: "PV Power Generation Curves", desc: "Developing site-specific annual clean energy production models based on hourly sun path data." },
+  { title: "BIM & Revit Integration", desc: "Integrating kinetic facade panel cassettes directly into building BIM models to ensure seamless structural detailing." },
+  { title: "Wind Load & Actuator Fatigue Analysis", desc: "Simulating high-altitude wind currents to verify actuator structural stability and lifetime durability." }
+];
+
+const steps = [
+  { num: "01", title: "Share Building Models", desc: "Upload your CAD, Revit, or structural BIM models of the target facade envelope." },
+  { num: "02", title: "Run Shading Simulations", desc: "Our laboratory runs annual solar path and shadow masking simulations for your exact coordinate site." },
+  { num: "03", title: "Load & Electrical Study", desc: "We calculate structural wind load capacity and HVAC/electrical tie-in profiles." },
+  { num: "04", title: "Deliver Feasibility Package", desc: "You receive a complete feasibility and ROI report, ready for architectural planning." }
+];
+---
+
+<Layout title="Labs - Shading & Shading Simulation Labs">
+  
+  <!-- Banner Section -->
+  <section class="theme-dark section-padding" style="padding-top: 150px; text-align: center;">
+    <div class="container-custom" style="max-width: 900px;">
+      <span style="font-family: var(--meta-font); color: var(--accent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;" class="fade-in-section">
+        Solara Simulation Labs
+      </span>
+      <h1 style="margin-top: 0.5rem; margin-bottom: 2rem; font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1.1;" class="fade-in-section">
+        Solar Shading &amp; Performance Labs
+      </h1>
+      <p style="color: rgba(255,255,255,0.7); font-size: 1.25rem; max-width: 700px; margin: 0 auto;" class="fade-in-section">
+        We simulate daylight glare, heat-transfer coefficient (U-value), and dynamic solar tracking paths to design optimal facade envelopes.
+      </p>
+    </div>
+  </section>
+
+  <!-- Who We Serve -->
+  <section class="theme-light section-padding">
+    <div class="container-custom" style="display: grid; grid-template-columns: 1fr 1.5fr; gap: 4rem;" id="serve-grid">
+      <div class="fade-in-section">
+        <h2 style="font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.15; margin: 0;">
+          Who We Serve
+        </h2>
+      </div>
+      <div class="fade-in-section" style="display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem;" id="serve-subgrid">
+        <div>
+          <h3 style="font-size: 1.35rem; margin-bottom: 0.75rem;">Architectural Firms</h3>
+          <p style="font-size: 0.95rem; line-height: 1.6;">Integrate kinetic features directly into elevations to meet high-performance environmental aesthetics.</p>
+        </div>
+        <div>
+          <h3 style="font-size: 1.35rem; margin-bottom: 0.75rem;">Real Estate Developers</h3>
+          <p style="font-size: 0.95rem; line-height: 1.6;">Quantify ROI from solar generation and structural HVAC downsizing before breaking ground.</p>
+        </div>
+        <div>
+          <h3 style="font-size: 1.35rem; margin-bottom: 0.75rem;">General Contractors</h3>
+          <p style="font-size: 0.95rem; line-height: 1.6;">Ensure fast, pre-assembled modular cassette fits onto standard window mullion systems.</p>
+        </div>
+        <div>
+          <h3 style="font-size: 1.35rem; margin-bottom: 0.75rem;">Sustainability Consultants</h3>
+          <p style="font-size: 0.95rem; line-height: 1.6;">Secure additional LEED v4 credits for Daylighting, Energy Optimization, and Material circularity.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Analytical Capabilities -->
+  <section class="theme-light-gray section-padding" style="border-top: 1px solid rgba(0,0,0,0.05);">
+    <div class="container-custom" style="display: flex; flex-direction: column; gap: 4rem;">
+      <div class="fade-in-section" style="max-width: 800px;">
+        <span style="font-family: var(--meta-font); color: var(--darkAccent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;">
+          Expertise
+        </span>
+        <h2 style="font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.15; margin: 0.5rem 0 0 0;">
+          Analytical Capabilities
+        </h2>
+      </div>
+
+      <div class="grid-custom">
+        {capabilities.map((cap) => (
+          <div class="fade-in-section" style="background: var(--white); padding: 2.5rem; border-radius: 20px; border: 1px solid rgba(0,0,0,0.05); display: flex; flex-direction: column; gap: 1rem;">
+            <h3 style="font-size: 1.35rem; color: var(--darkAccent); margin: 0;">{cap.title}</h3>
+            <p style="font-size: 0.95rem; color: rgba(0,0,0,0.75); line-height: 1.6; margin: 0;">{cap.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="theme-light section-padding" style="border-top: 1px solid rgba(0,0,0,0.05);">
+    <div class="container-custom" style="display: flex; flex-direction: column; gap: 4rem;">
+      <div class="fade-in-section" style="max-width: 800px;">
+        <span style="font-family: var(--meta-font); color: var(--darkAccent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;">
+          Process
+        </span>
+        <h2 style="font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.15; margin: 0.5rem 0 0 0;">
+          How Our Service Works
+        </h2>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem;" id="steps-grid">
+        {steps.map((st) => (
+          <div class="fade-in-section" style="display: flex; flex-direction: column; gap: 1rem;">
+            <div style="font-size: 3rem; font-family: var(--heading-font); color: var(--accent); font-weight: bold; line-height: 1;">
+              {st.num}
+            </div>
+            <h3 style="font-size: 1.25rem; margin: 0; color: var(--darkAccent);">{st.title}</h3>
+            <p style="font-size: 0.9rem; color: rgba(0,0,0,0.7); line-height: 1.6; margin: 0;">
+              {st.desc}
+            </p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Metrics we Test & Certifications -->
+  <section class="theme-light-gray section-padding" style="border-top: 1px solid rgba(0,0,0,0.05);">
+    <div class="container-custom" style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem;" id="cert-grid">
+      <div class="fade-in-section" style="display: flex; flex-direction: column; gap: 1.5rem;">
+        <h3 style="font-size: 1.8rem; margin: 0 0 0.5rem 0;">Certifications &amp; Standards</h3>
+        <p style="font-size: 0.95rem; line-height: 1.6; margin: 0;">
+          Our laboratory simulations and dynamic algorithms strictly align with local environmental building standards:
+        </p>
+        <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.75rem; margin-top: 0.5rem;">
+          <li style="display: flex; align-items: center; gap: 0.75rem; font-weight: bold;">
+            <span style="color: var(--accent); font-size: 1.25rem;">✔</span> ASHRAE 90.1 Compliance Standard
+          </li>
+          <li style="display: flex; align-items: center; gap: 0.75rem; font-weight: bold;">
+            <span style="color: var(--accent); font-size: 1.25rem;">✔</span> LEED BD+C Daylighting Simulation
+          </li>
+          <li style="display: flex; align-items: center; gap: 0.75rem; font-weight: bold;">
+            <span style="color: var(--accent); font-size: 1.25rem;">✔</span> ISO 9001 Actuation Durability Controls
+          </li>
+        </ul>
+      </div>
+
+      <div class="fade-in-section" style="display: flex; flex-direction: column; gap: 1.5rem;">
+        <h3 style="font-size: 1.8rem; margin: 0 0 0.5rem 0;">What We Test</h3>
+        <p style="font-size: 0.95rem; line-height: 1.6; margin: 0;">
+          Each design simulation verifies the performance variables of your facade cassette:
+        </p>
+        <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.75rem; margin-top: 0.5rem;">
+          <li style="display: flex; align-items: center; gap: 0.75rem; font-weight: bold;">
+            <span style="color: var(--accent); font-size: 1.25rem;">✔</span> Dynamic Daylight Glare Probability (DGP)
+          </li>
+          <li style="display: flex; align-items: center; gap: 0.75rem; font-weight: bold;">
+            <span style="color: var(--accent); font-size: 1.25rem;">✔</span> Solar Heat Gain Coefficient (SHGC) variance
+          </li>
+          <li style="display: flex; align-items: center; gap: 0.75rem; font-weight: bold;">
+            <span style="color: var(--accent); font-size: 1.25rem;">✔</span> Direct and diffuse solar load curve integration
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research Infrastructure -->
+  <section class="theme-light section-padding" style="border-top: 1px solid rgba(0,0,0,0.05);">
+    <div class="container-custom" style="display: grid; grid-template-columns: 1fr 1.5fr; gap: 4rem;" id="infra-grid">
+      <div class="fade-in-section">
+        <span style="font-family: var(--meta-font); color: var(--darkAccent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;">
+          Facilities
+        </span>
+        <h2 style="font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.15; margin: 0.5rem 0 0 0;">
+          University Research Infrastructure
+        </h2>
+      </div>
+      <div class="fade-in-section" style="display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem;" id="infra-subgrid">
+        <div>
+          <h3 style="font-size: 1.35rem; margin-bottom: 0.75rem;">UNO Advanced Materials Lab</h3>
+          <p style="font-size: 0.95rem; line-height: 1.6; color: rgba(0,0,0,0.75);">We conduct durability, fatigue, and environmental degradation testing on active composite facades.</p>
+        </div>
+        <div>
+          <h3 style="font-size: 1.35rem; margin-bottom: 0.75rem;">UNO Machine Shop</h3>
+          <p style="font-size: 0.95rem; line-height: 1.6; color: rgba(0,0,0,0.75);">Enables high-precision rapid prototyping of mechanical gears and tracking mount frames.</p>
+        </div>
+        <div>
+          <h3 style="font-size: 1.35rem; margin-bottom: 0.75rem;">UNO HPC Clusters</h3>
+          <p style="font-size: 0.95rem; line-height: 1.6; color: rgba(0,0,0,0.75);">Powers hourly shadow masks and EnergyPlus dynamic thermal facade load simulations at scale.</p>
+        </div>
+        <div>
+          <h3 style="font-size: 1.35rem; margin-bottom: 0.75rem;">Strategic Partners</h3>
+          <p style="font-size: 0.95rem; line-height: 1.6; color: rgba(0,0,0,0.75);">Collaborating with BIPV manufacturer Mitrex and prototyping lab Additive Innovators.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: Contact Form -->
+  <section class="theme-dark section-padding">
+    <div class="container-custom" style="max-width: 800px; text-align: center; margin-bottom: 3.5rem;">
+      <div class="fade-in-section">
+        <span style="font-family: var(--meta-font); color: var(--accent); font-size: 0.85rem; text-transform: uppercase; font-weight: var(--font-weight-bold); letter-spacing: 0.05em;">
+          Contact
+        </span>
+        <h2 style="font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.15; margin: 0.5rem 0 1rem 0;">
+          Ready to run a shading simulation for your project?
+        </h2>
+        <p style="color: rgba(255,255,255,0.7); max-width: 600px; margin: 0 auto;">
+          Contact our Simulation Lab team to obtain a layout quote or receive template file coordinates.
+        </p>
+      </div>
+    </div>
+
+    <div class="container-custom">
+      <div class="fade-in-section">
+        <ContactForm client:load />
+      </div>
+    </div>
+  </section>
+
+  <style>
+
+    @media (max-width: 900px) {
+      #serve-grid {
+        grid-template-columns: 1fr !important;
+        gap: 2.5rem !important;
+      }
+      #steps-grid {
+        grid-template-columns: 1fr 1fr !important;
+        gap: 2rem !important;
+      }
+      #cert-grid {
+        grid-template-columns: 1fr !important;
+        gap: 3rem !important;
+      }
+      #infra-grid {
+        grid-template-columns: 1fr !important;
+        gap: 2.5rem !important;
+      }
+    }
+    @media (max-width: 600px) {
+      #serve-subgrid {
+        grid-template-columns: 1fr !important;
+        gap: 1.5rem !important;
+      }
+      #steps-grid {
+        grid-template-columns: 1fr !important;
+        gap: 1.5rem !important;
+      }
+      #infra-subgrid {
+        grid-template-columns: 1fr !important;
+        gap: 1.5rem !important;
+      }
+    }
+  
+</style>
+
+</Layout>
