@@ -28,39 +28,39 @@ const team = [
 
 const advisors = [
   {
-    name: "Dr. Meftahul Ferdaus",
     role: "Academic Mentor",
-    bio: "Assists the team with scientific validation and energy tracking modeling."
+    affiliation: "University Research Partner",
+    bio: "Assists the team with scientific validation, thermal performance modeling, and energy tracking algorithms."
   },
   {
-    name: "Austin Collins",
     role: "Solar Industry Mentor",
-    bio: "Advises on PV cell integration, electrical grid logistics, and manufacturing."
+    affiliation: "Clean Energy Executive",
+    bio: "Advises on PV cell integration, electrical grid logistics, safety certifications, and commercial manufacturing."
   },
   {
-    name: "Travis Conrad",
-    role: "Facades Specialist, Mitrex",
-    bio: "Provides technical consulting on glass-integrated BIPV envelope assemblies."
+    role: "Facades Specialist",
+    affiliation: "BIPV Manufacturing Partner",
+    bio: "Provides technical consulting on glass-integrated building-integrated photovoltaics (BIPV) envelope assemblies."
   },
   {
-    name: "Jace Dugas",
-    role: "CEO, Additive Innovators",
-    bio: "Advises on structural 3D printing, materials engineering, and scaling DFM structures."
+    role: "Additive Manufacturing Advisor",
+    affiliation: "CEO, Prototyping & DFM Firm",
+    bio: "Advises on structural 3D printing, carbon fiber composites, and scaling design-for-manufacturing (DFM) structures."
   },
   {
-    name: "James Warton",
     role: "Facade Design Advisor",
-    bio: "Provides constructability reviews and envelope tie-in detail specifications."
+    affiliation: "Building Envelope Architect",
+    bio: "Provides constructability reviews, moisture barrier engineering, and envelope structural tie-in specifications."
   },
   {
-    name: "Dr. Mahdi Abdelguerfi",
-    role: "Computational Advisor (UNO)",
-    bio: "UNO Computer Science Department Chair, advising on high-performance shadow simulations."
+    role: "Computational Advisor",
+    affiliation: "University Computer Science Chair",
+    bio: "Advises on high-performance cloud clusters and parallelized solar path/shadow mask modeling."
   },
   {
-    name: "Shafin Khan",
     role: "Commercialization Mentor",
-    bio: "VP of Commercialization at TheBeach@UNO, guiding go-to-market and IP strategy."
+    affiliation: "University Incubator VP",
+    bio: "Guides go-to-market strategy, SBIR/STTR grant coordination, and intellectual property/patent filing pipelines."
   }
 ];
 ---
@@ -133,9 +133,9 @@ const advisors = [
         {advisors.map((adv) => (
           <div class="fade-in-section" style="background: var(--lightAccent); padding: 2.5rem; border-radius: 20px; display: flex; flex-direction: column; gap: 1rem;">
             <div>
-              <h3 style="font-size: 1.35rem; color: var(--darkAccent); margin: 0;">{adv.name}</h3>
+              <h3 style="font-size: 1.35rem; color: var(--darkAccent); margin: 0;">{adv.role}</h3>
               <div style="font-family: var(--meta-font); font-size: 0.8rem; font-weight: bold; color: rgba(0,0,0,0.4); text-transform: uppercase; margin-top: 0.25rem;">
-                {adv.role}
+                {adv.affiliation}
               </div>
             </div>
             <p style="font-size: 0.9rem; color: rgba(0,0,0,0.7); line-height: 1.6; margin: 0;">
